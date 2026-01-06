@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منيو إنفينيتي</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+
+    background-image:url("opp9.png");   /* اسم صورتك */
+    background-repeat:no-repeat;
+    background-position:center top;
+    background-size:contain;
+    background-color:#000;   /* لون خلفية مناسب للصورة */
+}
+@media(max-width:768px){
+    body{
+        background-size:contain;
+        background-position:center top;
+    }
+}
+.overlay{
+    background:none;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:none;
+    border-radius:20px;
+    padding:30px;
+    color:white;
+}
+
+.logo{
+    text-align:center;
+    font-size:2.5em;
+}
+
+.subtitle{
+    text-align:center;
+    color:#e8a44d;
+    margin-bottom:20px;
+}
+
+.nav{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.nav button{
+    padding:8px 15px;
+    margin:5px;
+    border:none;
+    border-radius:10px;
+    background:#e8a44d;
+    cursor:pointer;
+}
+
+.section{
+    margin-top:30px;
+}
+
+.section h2{
+    color:#e8a44d;
+    border-bottom:1px solid #777;
+    padding-bottom:8px;
+}
+
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    padding:6px 0;
+}
+
+.price{
+    color:#b7ffc3;
+}
+.logo{
+   text-align:center;
+   margin-top:40px;
+   margin-bottom:20px;
+}
+
+.logo img{
+   width:180px;   /* يمكنك تغيرها */
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+<div class="logo">
+    <img src="logo2.png" alt="infinty Cafe logo">
+</div>
+<div class="subtitle">منيو إنفينيتي</div>
+
+<div class="nav">
+    <button onclick="showSection('hot')">المشروبات الساخنة</button>
+    <button onclick="showSection('iced')">المشروبات الباردة</button>
+    <button onclick="showSection('juice')">العصائر</button>
+    <button onclick="showSection('mojito')">موهيتو</button>
+    <button onclick="showSection('milk')">ميلك شيك</button>
+    <button onclick="showSection('dessert')">حلويات</button>
+</div>
+
+<!-- HOT -->
+<div class="section" id="hot">
+<h2>المشروبات الساخنة</h2>
+
+<div class="menu-item"><span>قهوة V60</span><span class="price">5.00</span></div>
+<div class="menu-item"><span>إسبرسو (سنجل أو دبل)</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>إسبرسو موكاتشينو</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>قهوة تركية</span><span class="price">2.00</span></div>
+<div class="menu-item"><span>موكا</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>سبانش لاتيه</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>كوفي لاتيه</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>كراميل ماكياتو</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>ماتشا لاتيه</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>نسكافيه</span><span class="price">2.00</span></div>
+<div class="menu-item"><span>هوت شوكليت</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>شاي أحمر/أخضر</span><span class="price">2.00</span></div>
+<div class="menu-item"><span>شاي كرك</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>زهورات</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>زنجبيل فرش</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>إكسترا إضافات</span><span class="price">0.50</span></div>
+
+</div>
+
+<!-- ICED -->
+<div class="section" id="iced">
+<h2>القهوة الباردة</h2>
+
+<div class="menu-item"><span>آيس كوفي</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>آيس لاتيه</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>سبانش لاتيه</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>فرابتشينو</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>ماتشا لاتيه بارد</span><span class="price">4.00</span></div>
+
+</div>
+
+<!-- JUICE -->
+<div class="section" id="juice">
+<h2>العصائر الطبيعية</h2>
+
+<div class="menu-item"><span>برتقال</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>فراولة</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>مانجا</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>ليمون</span><span class="price">3.50</span></div>
+<div class="menu-item"><span>ليمون نعنع</span><span class="price">3.00</span></div>
+
+</div>
+
+<!-- MOJITO -->
+<div class="section" id="mojito">
+<h2>موهيتو</h2>
+
+<div class="menu-item"><span>ليمون</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>باشن فروت</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>بلو كوراسو</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>فراولة</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>بلو بيري</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>خوخ</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>رمان</span><span class="price">3.00</span></div>
+
+</div>
+
+<!-- MILKSHAKE -->
+<div class="section" id="milk">
+<h2>ميلك شيك</h2>
+
+<div class="menu-item"><span>أوريو</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>سنكرز</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>لوتس</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>فراولة</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>فانيلا</span><span class="price">4.00</span></div>
+<div class="menu-item"><span>شوكولاتة</span><span class="price">4.00</span></div>
+
+</div>
+
+<!-- DESSERT -->
+<div class="section" id="dessert">
+<h2>حلويات</h2>
+
+<div class="menu-item"><span>تشيز كيك</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>براوني كيك</span><span class="price">3.00</span></div>
+<div class="menu-item"><span>آيسكريم — إضافة</span><span class="price">1.00</span></div>
+
+</div>
+
+</div>
+</div>
+<script>
+
+function showSection(id){
+
+    // أخفي كل الأقسام
+    document.querySelectorAll('.section').forEach(sec=>{
+        sec.style.display = 'none';
+    });
+
+    // أظهر القسم المطلوب
+    document.getElementById(id).style.display = 'block';
+
+}
+
+// أول ما تفتح الصفحة — يظهر أول قسم
+showSection('hot');
+</script>
+
+</body>
+</html>
